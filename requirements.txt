@@ -1,0 +1,6 @@
+langchain
+ipykernel
+python-dotenv
+langchain-google-genai
+langchain_community
+langchain-groq
