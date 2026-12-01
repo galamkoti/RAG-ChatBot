@@ -1,3 +1,4 @@
+
 [project]
 name = "10-hr-agentic-yt"
 version = "0.1.0"
@@ -5,20 +6,31 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
+    "aiofiles>=25.1.0",
+    "chromadb>=1.5.9",
+    "fastapi>=0.165.0",
     "ipykernel>=7.4.0",
     "langchain>=1.5.2",
+    "langchain-chroma>=1.2.0",
     "langchain-community>=0.4.2",
+    "langchain-core>=1.8.4",
     "langchain-google-genai>=4.5.2",
     "langchain-groq>=1.2.1",
+    "langchain-huggingface>=1.3.0",
+    "loguru>=0.8.0",
+    "pydantic>=2.14.4",
+    "pypdf>=7.2.0",
     "python-dotenv>=1.2.4",
+    "python-multipart>=0.0.34",
+    "requests>=2.34.2",
+    "sentence-transformers>=6.3.0",
+    "streamlit>=1.67.0",
+    "uvicorn[standard]>=0.55.0",
 ]
-
-[project.scripts]
-10-hr-agentic-yt = "_10_hr_agentic_yt:main"
-
-[tool.uv.build-backend]
-module-name = "_10_hr_agentic_yt"
 
 [build-system]
 requires = ["uv_build>=0.13.10,<0.14.0"]
 build-backend = "uv_build"
+
+[tool.uv]
+package = false

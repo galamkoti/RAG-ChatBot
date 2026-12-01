@@ -4,3 +4,34 @@ python-dotenv
 langchain-google-genai
 langchain_community
 langchain-groq
+langchain-core
+langchain-chroma
+langchain-huggingface
+
+#Vectorstore
+chromadb
+
+#Embeddings
+sentence-transformers
+
+fastAPI
+uvicorn[standard]
+
+
+#pdf parsing
+PyPDF
+
+#Typing & utilities
+pydantic
+requests
+
+#logging
+loguru
+
+
+#file uploads
+aiofiles
+
+python-multipart
+
+streamlit

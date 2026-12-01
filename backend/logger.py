@@ -1,0 +1,18 @@
+import logging
+
+def setup_logger(name="rag-chatbot"):
+    logger=logging.getLogger(name)
+    logger.setLevel(logging.DEBUG)
+    #console handler
+    ch=logging.StreamHandler()
+    ch.setLevel(logging.DEBUG)
+
+    #formatter
+    formatter=logging.Formatter("[%(asctime)s] [%(levelname)s] - %(message)s ")
+    ch.setFormatter(formatter)
+
+    if not logger.hasHandlers():
+        logger.addHandler(ch)
+    return logger
+
+logger=setup_logger()
