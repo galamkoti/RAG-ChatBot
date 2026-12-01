@@ -12,3 +12,6 @@ Try to have only one venv for the whole repo
 
 streamlit run .\app.py => to run the streamlit app
 uvicorn app:app --reload --host 127.0.0.1 --port 8001  => to run the FastAPI using uvicorn
+
+demo of the App in the Local:
+<img width="1908" height="1027" alt="image" src="https://github.com/user-attachments/assets/fdef6200-f2ab-43bb-a7f3-c0983215105c" />
