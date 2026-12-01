@@ -1,3 +1,5 @@
+RAG CHATBOT using FLASK API And Streamlit
+
 1. Initialize a repo with: uv init
 2. create a virtaul env using : uv venv
 3. activate the venv using  : .venv\Scripts\activate 
